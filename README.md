@@ -149,13 +149,24 @@ This experience helped me understand the importance of **high-quality data in AI
 ## 📊 <strong>GitHub Stats</strong>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prabirprojects&show_icons=true&theme=dark&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prabirprojects&layout=compact&theme=dark&hide_border=true&langs_count=8" width="45%" />
+  <a href="https://github.com/Prabirprojects#year-list"><img src="https://raw.githubusercontent.com/Prabirprojects/Prabirprojects/output/github-stats.svg" width="48%" alt="GitHub contribution, repository, and star totals" /></a>
+  <a href="https://github.com/Prabirprojects?tab=repositories"><img src="https://raw.githubusercontent.com/Prabirprojects/Prabirprojects/output/top-languages.svg" width="45%" alt="Top languages in my public repositories" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Prabirprojects&theme=dark&hide_border=true" width="52%" />
+  <a href="https://github.com/Prabirprojects#year-list"><img src="https://raw.githubusercontent.com/Prabirprojects/Prabirprojects/output/contribution-streak.svg" width="52%" alt="Current and longest contribution streaks" /></a>
 </p>
+
+<details>
+  <summary>Explore my GitHub metrics</summary>
+
+  - [Contribution calendar and activity timeline](https://github.com/Prabirprojects#year-list)
+  - [Browse my repositories](https://github.com/Prabirprojects?tab=repositories)
+  - [See the latest stats refresh](https://github.com/Prabirprojects/Prabirprojects/actions/workflows/snake.yml)
+
+  Contribution totals follow GitHub's calendar and include anonymized private activity when it is visible on my profile. Language percentages use code bytes from my public repositories.
+
+</details>
 
 ## Github Trophies
 
@@ -172,7 +183,7 @@ This experience helped me understand the importance of **high-quality data in AI
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prabirprojects&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph" />
+  <a href="https://github.com/Prabirprojects#year-list"><img src="https://raw.githubusercontent.com/Prabirprojects/Prabirprojects/output/contribution-activity.svg" width="95%" alt="GitHub contribution graph for the past 30 days" /></a>
 </p>
 
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
