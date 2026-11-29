@@ -108,11 +108,11 @@ Compares Logistic Regression and Random Forest on imbalanced credit card transac
 
 ### 🎬 Netflix Content Recommendation System
 
-Recommends similar Netflix titles using TF-IDF and cosine similarity on title metadata. Compares genre overlap with a random baseline.
+Task 1 for the **Auspify Technologies Machine Learning Internship**. Recommends similar Netflix titles from catalog metadata using TF-IDF and cosine similarity. Includes a runnable CLI, an executed notebook, and a random-baseline evaluation with a separate genres-held-out check.
 
-**Tech** · Python, scikit-learn, Jupyter
+**Tech** · Python, scikit-learn, Pandas, Jupyter
 
-🔗 [View repository](https://github.com/Prabirprojects/Netflix-Content-Recommendation-System)
+🔗 [View repository](https://github.com/Prabirprojects/Netflix-Content-Recommendation-System) · [Portfolio details](https://prabirprojects.github.io/#netflix-recommender)
 
 ### ❤️ Heart Disease Prediction
 
