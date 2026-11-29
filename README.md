@@ -72,39 +72,83 @@
 
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
 
-## 🚀 <strong>Featured Projects</strong>
+## 🚀 <strong>Projects</strong>
+
+### 🛠️ JobPilot AI
+
+A mobile-friendly job search app that matches listings to role, location, and experience preferences. It includes scheduled job digests and Telegram alerts.
+
+**Tech** · React, Python, Neon PostgreSQL, Vercel
+
+🔗 [Open JobPilot AI](https://jobpilot-ai-orpin.vercel.app/) · [Portfolio details](https://prabirprojects.github.io/#jobpilot-ai)
+
+### 🧠 PDF Question Answering System
+
+A retrieval-augmented generation app that answers questions about uploaded PDFs and displays the passages it retrieved.
+
+**Tech** · Python, LangChain, FAISS, Hugging Face, Streamlit
+
+🔗 [Try the retrieval example](https://prabirprojects.github.io/#work)
 
 ### 🍽️ AI Restaurant Idea Generator
 
-An AI-powered application that generates complete restaurant concepts using LLMs.
+Turns a brief into a restaurant concept, signature dishes, and marketing ideas, with validated structured output.
 
-**Features:** Restaurant name • Tagline • Concept • Target audience • Ambience • Signature dishes • Structured AI output
+**Tech** · Python, Streamlit, LangChain, OpenRouter, Pydantic
 
-**Tech:** Python • Streamlit • LangChain • OpenRouter • Pydantic
-
-🔗 [View Project](https://github.com/Prabirprojects/AI-Restaurant-Idea-Generator)
+🔗 [View repository](https://github.com/Prabirprojects/AI-Restaurant-Idea-Generator)
 
 ### 💳 Financial Fraud Detection
 
-A machine learning system designed to detect potentially fraudulent financial transactions from highly imbalanced transaction data.
+Compares Logistic Regression and Random Forest on imbalanced credit card transactions to evaluate how thresholds affect missed fraud and false alerts.
 
-**Highlights:** Credit card transaction dataset • Imbalanced classification • Feature analysis • Model evaluation (Precision / Recall / F1-score, Confusion matrix) • Streamlit deployment
+**Tech** · Python, Pandas, NumPy, scikit-learn, Streamlit
 
-**Tech:** Python • Pandas • NumPy • Scikit-Learn • Machine Learning • Streamlit
+🔗 [View repository](https://github.com/Prabirprojects/Financial-Fraud-Detection)
 
-🔗 [View Project](https://github.com/Prabirprojects/Financial-Fraud-Detection)
+### 🎬 Netflix Content Recommendation System
+
+Recommends similar Netflix titles using TF-IDF and cosine similarity on title metadata. Compares genre overlap with a random baseline.
+
+**Tech** · Python, scikit-learn, Jupyter
+
+🔗 [View repository](https://github.com/Prabirprojects/Netflix-Content-Recommendation-System)
+
+### ❤️ Heart Disease Prediction
+
+An artificial neural network learning project that classifies heart disease from clinical dataset features and evaluates results on held-out data.
+
+**Tech** · Python, scikit-learn, Pandas, NumPy
+
+🔗 [Portfolio details](https://prabirprojects.github.io/#work)
 
 ### 📊 Malnutrition Data Analysis
 
-Data analysis project focused on cleaning, manipulating, exploring and visualizing malnutrition-related datasets.
+Explores country and regional malnutrition datasets and visualizes the findings.
 
-**Tech:** Python • Pandas • NumPy • Matplotlib • Seaborn • Plotly • Power BI
+**Tech** · Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Power BI
 
-### 🧠 RAG Application
+🔗 [View repository](https://github.com/Prabirprojects/Data-Analysis)
 
-Currently exploring **Retrieval-Augmented Generation** and building applications that connect documents, retrieval systems and LLMs.
+### 🛒 Customer Shopping Behaviour Analysis
 
-🚧 **In Progress**
+An exploratory analysis of 3,900 shopping records, including treatment of missing review ratings and visualizations of customer purchasing patterns.
+
+**Tech** · Python, Pandas, data visualization
+
+### 🌫️ Air Quality Report Dashboard
+
+An interactive Power BI report on Indian cities and states, with AQI trends, pollutant indicators, and geographic comparisons.
+
+**Tech** · Power BI, Power Query, DAX
+
+🔗 [View repository](https://github.com/Prabirprojects/Air_quality_report_dashboard)
+
+### 🌐 Developer Portfolio
+
+A personal site with filterable project cards and an interactive example of document retrieval.
+
+🔗 [Visit portfolio](https://prabirprojects.github.io/) · [GitHub Pages source](https://github.com/Prabirprojects/prabirprojects.github.io) · [Earlier portfolio source](https://github.com/Prabirprojects/portfolio)
 
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
 
