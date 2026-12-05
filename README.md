@@ -76,9 +76,9 @@
 
 ### 🛠️ JobPilot AI
 
-A mobile-friendly job search app that matches listings to role, location, and experience preferences. It includes scheduled job digests and Telegram alerts.
+A personal morning shortlist of recent jobs. Save your résumé and preferences, choose a reminder time (8:00 AM IST by default), and review ranked matches from configured sources. Search as a guest or sign in for a personal shortlist; apply on the original listing.
 
-**Tech** · React, Python, Neon PostgreSQL, Vercel
+**Tech** · Python/FastAPI, JavaScript, Neon PostgreSQL, GitHub Actions, Vercel
 
 🔗 [Open JobPilot AI](https://jobpilot-ai-orpin.vercel.app/) · [Portfolio details](https://prabirprojects.github.io/#jobpilot-ai)
 
