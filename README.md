@@ -24,6 +24,13 @@
 
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
 
+
+### Featured New Project: [Jarvis - Cloud Voice & Screen AI Desktop Assistant](https://github.com/Prabirprojects/my-assistant)
+- Real-time **Skydive-style** voice and live screen control for Windows powered by **Google Gemini Live API**
+- Zero local LLMs (~32 MB idle wake daemon) with **Ctrl+Alt+Enter**, **double-clap**, and **"Hey Jarvis"** wake triggers
+- Floating glowing Gemini search/indicator bar, **23 Windows & UI Automation tools**, Brave/Chrome smart routing, and self-correction memory
+<hr style="border: 1px solid #ddd; margin: 20px 0;">
+
 ## 🛠️ <strong>Skills</strong>
 <img align="right" alt="Coding" width="375" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHc5ejA5eWw3enl3MXlsdDlocjU4YmpsaHprYzhncjl3MXMwN3dwcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/jBOOXxSJfG8kqMxT11/giphy.gif">
 
