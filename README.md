@@ -1,4 +1,4 @@
-<!-- 🧬 PROFILE README -->
+﻿<!-- 🧬 PROFILE README -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=FFA500&center=true&vCenter=true&width=600&lines=Hey+I'm+Prabir+Pattanayak+%F0%9F%91%8B;AI%2FML+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Machine+Learning+%7C+Generative+AI+%E2%9C%A8;Python+%7C+SQL+%7C+Pandas+%7C+NumPy+%F0%9F%90%8D;Building+Practical+AI+Applications+%F0%9F%9A%80" />
@@ -28,7 +28,8 @@
 ### Featured New Project: [Jarvis - Cloud Voice & Screen AI Desktop Assistant](https://github.com/Prabirprojects/my-assistant)
 - Real-time **Skydive-style** voice and live screen control for Windows powered by **Google Gemini Live API**
 - Zero local LLMs (~32 MB idle wake daemon) with **Ctrl+Alt+Enter**, **double-clap**, and **"Hey Jarvis"** wake triggers
-- Floating glowing Gemini search/indicator bar, **23 Windows & UI Automation tools**, Brave/Chrome smart routing, and self-correction memory
+- Floating glowing Gemini search/indicator bar, **33 Windows & UI Automation tools**, configurable browser routing, and self-correction memory
+- **Links:** [v1.0.0 Release](https://github.com/Prabirprojects/my-assistant/releases/tag/v1.0.0) · [Agensi Skill](https://www.agensi.io/skills/jarvis-desktop-companion) · [GitHub Actions CI](https://github.com/Prabirprojects/my-assistant/actions/workflows/ci.yml)
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
 
 ## 🛠️ <strong>Skills</strong>
@@ -80,6 +81,22 @@
 <hr style="border: 1px solid #ddd; margin: 20px 0;">
 
 ## 🚀 <strong>Projects</strong>
+
+### 🎙️ AI Mock Interview Coach (STT + TTS)
+
+Lightweight, headless voice interview coach supporting **any custom role** (plus fresher presets for QA, Python/SQL, AI/ML, and HR). Records spoken answers, computes pure-Python **Speech Radar** metrics (WPM, long pauses, filler words), transcribes via **Gemini Cloud STT**, scores across 4 dimensions (*Clarity, STAR Structure, Technical Accuracy, Confidence*), speaks back a sharper rewrite via **Gemini TTS**, and saves Markdown scorecards.
+
+**Tech** · Python, Gemini API (STT / Evaluator / TTS), sounddevice, GitHub Actions CI
+
+🔗 [Repository](https://github.com/Prabirprojects/ai-mock-interview-coach) · [v1.0.0 Release](https://github.com/Prabirprojects/ai-mock-interview-coach/releases/tag/v1.0.0)
+
+### 🏠 HomeCare Voice AI Agent
+
+Voice-driven repair assistant built with **LangGraph + LangChain + RAG**, dual database support (**PostgreSQL / MongoDB**), **LangSmith** tracing, and an interactive web control center.
+
+**Tech** · Python, FastAPI, LangGraph, LangChain, RAG, PostgreSQL, MongoDB, LangSmith
+
+🔗 [Repository](https://github.com/Prabirprojects/voice-ai-repair-agent) · [Demo Video (v1.0-demo)](https://github.com/Prabirprojects/voice-ai-repair-agent/releases/tag/v1.0-demo)
 
 ### 🛠️ JobPilot AI
 
